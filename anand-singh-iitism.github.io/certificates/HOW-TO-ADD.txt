@@ -1,0 +1,5 @@
+Put your certificate files in this folder, for example:
+  cfa-level-1.pdf, nism-viii.pdf, nism-xv.pdf, sap-fico.pdf
+
+Then send them to Claude (or edit index.html yourself): each "View certificate"
+button has data-file="" - set it to the file path, e.g. data-file="certificates/nism-viii.pdf"
