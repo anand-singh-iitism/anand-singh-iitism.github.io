@@ -1,3 +1,0 @@
-Put internship certificates, experience letters, reports and screenshots here, for example:
-  annapurna-certificate.pdf, annapurna-report.pdf,
-  brilliance-soft-certificate.pdf, powerbi-dashboard.png, codingal-letter.pdf
